@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T00:59:20.734Z",
+  "generatedAt": "2026-12-07T00:49:39.062Z",
   "snapshots": [
     {
       "regionCode": "0215",
@@ -1539,42 +1539,42 @@
       "total": {
         "code": "total",
         "label": "Belanja Daerah",
-        "budget": "6900214620675",
-        "realized": "5166324354142.2"
+        "budget": "7730635256439",
+        "realized": "4240973024672.9"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
-          "budget": "2250369936879",
-          "realized": "1866783478264"
+          "budget": "2164025914287",
+          "realized": "1668459884582"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
-          "budget": "3040456500183",
-          "realized": "2411410431879.1"
+          "budget": "3359780544686",
+          "realized": "1909259815648"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
-          "budget": "1197962239352",
-          "realized": "635017041967.08"
+          "budget": "1725657630591",
+          "realized": "437721555696.84"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
-          "budget": "411425944261",
-          "realized": "253113402032"
+          "budget": "481171166875",
+          "realized": "225531768746"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=15",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=15",
-        "publishedAt": "2026-11-22",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "f78706e7b64cce63f6e4dc134503384fb364ecbece2fbe2ff668a7ecdd146f6e",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0215-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "c55584b10b3c089183318505c57daaecb19d3d40d69dac5025af997a1df77044",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0215-2026-10.xml"
       }
     },
     {
@@ -3147,9 +3147,9 @@
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=14",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=14",
         "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "bd752767d433c3a0496f1d3be57a0a4d95c008b251b7436756d16217f276f34b",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0214-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0214-2026-10.xml"
       }
     },
     {
@@ -4722,9 +4722,9 @@
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=03",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=03",
         "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "d41ecc43d25bb309a56c6b17329a839616d5e763481ddd6ab16a67743b1ca213",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0203-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0203-2026-10.xml"
       }
     },
     {
@@ -6296,10 +6296,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=16",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=16",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "35853bd03fcd904f7078c0f6ee05649ee721241f7bfa0dc3664a94323b60e1c3",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0216-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0216-2026-10.xml"
       }
     },
     {
@@ -7871,10 +7871,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=19",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=19",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "6208b6c36e29eae603944941493ace7d6ef39f1d1928889de85b12e1c8d53ad9",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0219-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0219-2026-10.xml"
       }
     },
     {
@@ -9446,10 +9446,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=18",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=18",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "27145526b01da30cd1743639042060763249604c40fa04dd9b25e9ae51d27921",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0218-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0218-2026-10.xml"
       }
     },
     {
@@ -10989,32 +10989,32 @@
       "total": {
         "code": "total",
         "label": "Belanja Daerah",
-        "budget": "1776362427274",
+        "budget": "1732250099021",
         "realized": "1143494826090.6"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
-          "budget": "733438531936.88",
+          "budget": "698678243549.7",
           "realized": "584045442877"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
-          "budget": "508280569967.12",
+          "budget": "518463879525.3",
           "realized": "302100910802"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
-          "budget": "194337732510",
+          "budget": "258663025559",
           "realized": "108919769170.6"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
-          "budget": "340305592860",
+          "budget": "256444950387",
           "realized": "148428703241"
         }
       ],
@@ -11022,9 +11022,9 @@
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=24",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=24",
         "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "e320ca114569672ec396fcf5c8dd2753b347adb51dc7b80a7fd3af829233a803",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0224-2026-10.xml"
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "0f2192268daf07544e134f3e42fd4d3d50a60d54d0966a70a5c5dfde04041b8f",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0224-2026-10.xml"
       }
     },
     {
@@ -12565,7 +12565,7 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "2185835604454",
-        "realized": "1439064180468"
+        "realized": "1439154452068"
       },
       "categories": [
         {
@@ -12578,13 +12578,13 @@
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "424658603106",
-          "realized": "344534902960"
+          "realized": "344578604560"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "105030696117",
-          "realized": "73286859503"
+          "realized": "73333429503"
         },
         {
           "code": "lainnya",
@@ -12596,10 +12596,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=06",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=06",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "8ec2d363e360e6045e81c267548c0d981b6414a426dbe0dbbf2257de0f018314",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0206-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "8cb302689dea179d7745c2c29a0427d3427625fe0de86e429d7333ebc2261421",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0206-2026-10.xml"
       }
     },
     {
@@ -14140,20 +14140,20 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "1290460633487",
-        "realized": "860799738578"
+        "realized": "873262724084"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "640498970388",
-          "realized": "510104992095"
+          "realized": "512433805553"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "292223793395",
-          "realized": "190487129751"
+          "realized": "200621301799"
         },
         {
           "code": "modal",
@@ -14171,10 +14171,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=04",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=04",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "893b88da634cdacad99614d5370c36ae308b91655ae79cf32468154e94ba6f8d",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0204-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "55591f9f6abf7ea8750b8b4d9dea3f676a0d9a2b7fe107db6368d5007e7efb87",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0204-2026-10.xml"
       }
     },
     {
@@ -15715,26 +15715,26 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "1848990625418.9",
-        "realized": "1261309387032.8"
+        "realized": "1268542902543.8"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "727980984895.24",
-          "realized": "582891332127"
+          "realized": "581313693639"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "649662961008.71",
-          "realized": "374248572561.76"
+          "realized": "382747535063.76"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "204821464507.37",
-          "realized": "97795631260"
+          "realized": "98107822757"
         },
         {
           "code": "lainnya",
@@ -15746,10 +15746,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=01",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=01",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "b44702cbd66935dfce4ce8134bbe02604040ca5c3a21d657e35c10e461ada1c1",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0201-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "bd2c69183d9d06a043768196065e24d1ba112db395fc779554902504a7f14b19",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0201-2026-10.xml"
       }
     },
     {
@@ -17290,41 +17290,41 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "686420397833",
-        "realized": "421529025425.42"
+        "realized": "415208240184.53"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "306163830718.88",
-          "realized": "220009396701"
+          "realized": "209774172601"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "266391931128.12",
-          "realized": "153701429114.42"
+          "realized": "158854594249.53"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "98460833609",
-          "realized": "40971802841"
+          "realized": "39833699341"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
           "budget": "15403802377",
-          "realized": "6846396769"
+          "realized": "6745773993"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=17",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=17",
-        "publishedAt": "2026-11-22",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "62c7919e62949c91c3b64c11f446c2d7c60066a67407ea19179d87f47035b2ba",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0217-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "0e7922b526a085558f52957e034aec3f0a93522d9d49ebfa0b3995bc59b104aa",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0217-2026-10.xml"
       }
     },
     {
@@ -18865,7 +18865,7 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "763696348617",
-        "realized": "542251853064.72"
+        "realized": "547053027648.72"
       },
       "categories": [
         {
@@ -18878,7 +18878,7 @@
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "245300525901",
-          "realized": "163768538329.72"
+          "realized": "163774159913.72"
         },
         {
           "code": "modal",
@@ -18890,16 +18890,16 @@
           "code": "lainnya",
           "label": "Belanja Lainnya",
           "budget": "88798524900",
-          "realized": "43480048430"
+          "realized": "48275601430"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=20",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=20",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "4b8ab1cdd08d0e79a0a4d220fe6d453c693aacacb7895cec5862703d866d7c4c",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0220-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "107d54e15e63f6341b7e804197d87b37706689340b9242d091147f29d765c961",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0220-2026-10.xml"
       }
     },
     {
@@ -20440,26 +20440,26 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "512850730079",
-        "realized": "295632931056.15"
+        "realized": "303220853154.15"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "251404382274",
-          "realized": "174431341775.19"
+          "realized": "173676095187.19"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "125230480805",
-          "realized": "62013688706.96"
+          "realized": "69821955132.96"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "82449684091",
-          "realized": "21866193249"
+          "realized": "22401095509"
         },
         {
           "code": "lainnya",
@@ -20471,10 +20471,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=21",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=21",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "9273f6c28380813b2b771a576a7a7f4b8e251f554e2fe7d255daad5e8414205b",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0221-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "fc77ef1fc718264c05b5bd523df576051f258f67ad0b958087d7167a6e1ad32b",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0221-2026-10.xml"
       }
     },
     {
@@ -22015,7 +22015,7 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "1186837282413",
-        "realized": "821599066949.46"
+        "realized": "821921304044.46"
       },
       "categories": [
         {
@@ -22028,7 +22028,7 @@
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "283634610022",
-          "realized": "139950006058"
+          "realized": "140272243153"
         },
         {
           "code": "modal",
@@ -22046,10 +22046,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=02",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=02",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "57d47a962886273bf78208d8e2be102897d314bc3e802be165c1d1c57ac9790c",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0202-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "c045ebf601335f635d9154ab9cf2171ce201dd1e4188d9200517b1c8739f021a",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0202-2026-10.xml"
       }
     },
     {
@@ -23621,10 +23621,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=05",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=05",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "93af12c81c79b6e027722343b8e4451db6cb4c2e8d6e4f98227cf962ae1dc457",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0205-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0205-2026-10.xml"
       }
     },
     {
@@ -25165,7 +25165,7 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "1835972267306.8",
-        "realized": "1256264879543.7"
+        "realized": "1256349162310.7"
       },
       "categories": [
         {
@@ -25178,7 +25178,7 @@
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "449752778310.4",
-          "realized": "341287990012.68"
+          "realized": "341372272779.68"
         },
         {
           "code": "modal",
@@ -25196,10 +25196,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=07",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=07",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "f0272fc7c7591dbda3a3b3fb82a03c4e7ed21b71af51cec69854f314362ecb8c",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0207-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "23688c43af055efdf2c07d36ab522fcfcf276ce1022e4c238ab490e57abf099c",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0207-2026-10.xml"
       }
     },
     {
@@ -26771,10 +26771,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=08",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=08",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "d381e691970b242e70f87bb7cda356e2066e262cb6c7d84ceccc21ebef8baf4a",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0208-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0208-2026-10.xml"
       }
     },
     {
@@ -28315,41 +28315,41 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "2427297820180",
-        "realized": "1852345537516"
+        "realized": "1886127713497"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "1320674341078",
-          "realized": "1009924364163"
+          "realized": "1036309403059"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "531796182639",
-          "realized": "345049585450"
+          "realized": "351799222260"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "114029394463",
-          "realized": "207847397709"
+          "realized": "208399965984"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
           "budget": "460797902000",
-          "realized": "289524190194"
+          "realized": "289619122194"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=09",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=09",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "7e31831a5ddc0e778cc44f37220cbee06ae609dc99f2b8fae7e3840da2a0b3c3",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0209-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "c50d17e191b0663fde6dbfe981926c97b5d7b0a21b145d6385f5c0f0ccae576d",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0209-2026-10.xml"
       }
     },
     {
@@ -29921,10 +29921,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=10",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=10",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "e60e8913f07833a64122d622895eb9c4a54df98a26a7a66f05a044b07f17bfae",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0210-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0210-2026-10.xml"
       }
     },
     {
@@ -31465,41 +31465,41 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "1144092891683",
-        "realized": "713766083827.9"
+        "realized": "733795942187.84"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "550898131543.21",
-          "realized": "404494814453"
+          "realized": "419972725531"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "361574115692.95",
-          "realized": "189867701504.9"
+          "realized": "194380898786.84"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "87517633567.21",
-          "realized": "57795646481"
+          "realized": "57819546481"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
           "budget": "144103010879.63",
-          "realized": "61607921389"
+          "realized": "61622771389"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=11",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=11",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "933625ffeb40146306e6d87ef45bc7d2a32ee17e912e81217eaaa8d2519ee3da",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0211-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "eba188f22ea9248e577bdc3cfb02f7008c67d912a310a2ea9c6d036282026f33",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0211-2026-10.xml"
       }
     },
     {
@@ -33071,10 +33071,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=12",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=12",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "d8ee52e5784efd8f5ca30ad08f8b2999981063106b626cb767371bdb5cc466c4",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0212-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0212-2026-10.xml"
       }
     },
     {
@@ -34646,10 +34646,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=13",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=13",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "5685a186f9e88900b5af1021522157809eeaf4053c3db4b78f24226eb83602f3",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0213-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0213-2026-10.xml"
       }
     },
     {
@@ -36189,42 +36189,42 @@
       "total": {
         "code": "total",
         "label": "Belanja Daerah",
-        "budget": "1510573744518.6",
+        "budget": "1616959054021.2",
         "realized": "838539539281.46"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
-          "budget": "511813953332.45",
+          "budget": "524967846563.83",
           "realized": "372665393236.52"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
-          "budget": "293288173842.68",
+          "budget": "396314915183.65",
           "realized": "154915220238.14"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
-          "budget": "189388326202.54",
+          "budget": "327291992536.42",
           "realized": "69971319521.8"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
-          "budget": "516083291140.96",
+          "budget": "368384299737.26",
           "realized": "240987606285"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=22",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=22",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "85fd4373f54c1bf2d79ac62762d6d4fe93ce05de88f7ad6add9fb436d5b14bf2",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0222-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "4b07530c4f521f2a21525212f010d14839b00ba1f266826240c0436c656fdde0",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0222-2026-10.xml"
       }
     },
     {
@@ -37765,41 +37765,41 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "955375646227.49",
-        "realized": "643781646078"
+        "realized": "655074955562"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "485840560469.58",
-          "realized": "363262727130"
+          "realized": "370898808725"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
-          "budget": "243169393410.95",
-          "realized": "146911354443"
+          "budget": "243364393410.95",
+          "realized": "149688788832"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
-          "budget": "106032575448.96",
-          "realized": "38568208976"
+          "budget": "107092575448.96",
+          "realized": "39160489976"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
-          "budget": "120333116898",
-          "realized": "95039355529"
+          "budget": "119078116898",
+          "realized": "95326868029"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=23",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=23",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "98576ce5f952af39e4567527bfdfbd3084af17d3eab8df2ec7f0879fe482e135",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0223-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "418381e45897d89701213977da29a9904e56d050e91936413b1aac5aeee2ff00",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0223-2026-10.xml"
       }
     },
     {
@@ -39339,42 +39339,42 @@
       "total": {
         "code": "total",
         "label": "Belanja Daerah",
-        "budget": "776132854498.12",
+        "budget": "838715395172.09",
         "realized": "559760261355.85"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
-          "budget": "352947488688.1",
+          "budget": "361037387580.68",
           "realized": "295705507679"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
-          "budget": "225359480818.58",
+          "budget": "272588289592.55",
           "realized": "153843121475.71"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
-          "budget": "52050202929.44",
+          "budget": "100725131970.86",
           "realized": "20144662552.76"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
-          "budget": "145775682062",
+          "budget": "104364586028",
           "realized": "90066969648.38"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=25",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=25",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "b9811cc0d1728df28068f48bdd83e31e25685f828a2d20dbb55e7f6ea29471de",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0225-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "c69be19662ea1120db2dbade6102970d4a2412be78134788765487d77566a536",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0225-2026-10.xml"
       }
     },
     {
@@ -40946,10 +40946,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=26",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=26",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "77fdc57b9dfa1a71f883e567b7e02cc239a26563363a66b8983d48aaaa3fd116",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0226-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0226-2026-10.xml"
       }
     },
     {
@@ -42521,10 +42521,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=27",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=27",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "13663036cfcf77847f202c09df20de83609c4a8fb0d6b409e8062307c59819f8",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0227-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0227-2026-10.xml"
       }
     },
     {
@@ -44065,41 +44065,41 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "1205220998592",
-        "realized": "584620597010"
+        "realized": "706926305212.46"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "431660885564",
-          "realized": "284893823301"
+          "realized": "319041199108"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "293795215195",
-          "realized": "160745336462"
+          "realized": "186938521412.46"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "137382139040",
-          "realized": "14230827413"
+          "realized": "30724058517"
         },
         {
           "code": "lainnya",
           "label": "Belanja Lainnya",
           "budget": "342382758793",
-          "realized": "124750609834"
+          "realized": "170222526175"
         }
       ],
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=28",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=28",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "21dfbec3e8be054213bd48f06c2facf3744b5386aa44e5736d1a3a8a1dec96c2",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0228-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "bd37ca6a1f11c880967b227b95db6ceb07fd3f6a3a2c59725c14552469eaa144",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0228-2026-10.xml"
       }
     },
     {
@@ -45671,10 +45671,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=29",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=29",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "537d8182abef65cbeb419d652e1b771dded1d59c581ce5ac49ae54092b96a3ca",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0229-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0229-2026-10.xml"
       }
     },
     {
@@ -47246,10 +47246,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=30",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=30",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "1ffbff92570390026a5723a844a1ed54817d9e33831ee6b4dbc689528cffb2a6",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0230-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0230-2026-10.xml"
       }
     },
     {
@@ -48790,14 +48790,14 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "873117360233",
-        "realized": "428267957428.77"
+        "realized": "428255549686.77"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "501507808982.14",
-          "realized": "269663022948"
+          "realized": "269650615206"
         },
         {
           "code": "barang-jasa",
@@ -48821,10 +48821,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=31",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=31",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "34f0cf3c62fd21f259e597c8d60db889d58c70c4b8945441ce4b0467b5fdddaa",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0231-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "aa14ed417d26dbb7199c3bbb9be0de22676b4b5b9584038ab221752de3f09188",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0231-2026-10.xml"
       }
     },
     {
@@ -50365,26 +50365,26 @@
         "code": "total",
         "label": "Belanja Daerah",
         "budget": "894728679767.42",
-        "realized": "513745931544.92"
+        "realized": "524921920922.92"
       },
       "categories": [
         {
           "code": "pegawai",
           "label": "Belanja Pegawai",
           "budget": "360863145611.42",
-          "realized": "274822917544.42"
+          "realized": "285047347908.42"
         },
         {
           "code": "barang-jasa",
           "label": "Belanja Barang dan Jasa",
           "budget": "141149077888",
-          "realized": "46179777835.5"
+          "realized": "47129404149.5"
         },
         {
           "code": "modal",
           "label": "Belanja Modal",
           "budget": "285282811934",
-          "realized": "136731556567"
+          "realized": "136733489267"
         },
         {
           "code": "lainnya",
@@ -50396,10 +50396,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=32",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=32",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
-        "batchId": "8c5cb2bdf302a7bca84079e717bab107aec5337f6cf55789fa309c230008fee8",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0232-2026-10.xml"
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "batchId": "d4ea6ce37b1e7fc516b4d7245b73e5813c4b099e5cd6a845c9335d962bc83a9e",
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0232-2026-10.xml"
       }
     },
     {
@@ -51971,10 +51971,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=33",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=33",
-        "publishedAt": "2026-11-29",
-        "checkedAt": "2026-11-30T00:59:20.734Z",
+        "publishedAt": "2026-12-06",
+        "checkedAt": "2026-12-07T00:49:39.062Z",
         "batchId": "2642cffd655ea732489e95b1f702e992bc38aaddc2b51ee4206c5f3299961f15",
-        "rawPath": "/data/raw/2026-11-30T00-59-20-734Z/0233-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0233-2026-10.xml"
       }
     }
   ]
