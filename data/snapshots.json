@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T00:49:39.062Z",
+  "generatedAt": "2026-12-14T08:25:29.892Z",
   "snapshots": [
     {
       "regionCode": "0215",
@@ -7872,9 +7872,9 @@
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=19",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=19",
         "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "6208b6c36e29eae603944941493ace7d6ef39f1d1928889de85b12e1c8d53ad9",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0219-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0219-2026-10.xml"
       }
     },
     {
@@ -9446,10 +9446,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=18",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=18",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "27145526b01da30cd1743639042060763249604c40fa04dd9b25e9ae51d27921",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0218-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0218-2026-10.xml"
       }
     },
     {
@@ -11022,9 +11022,9 @@
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=24",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=24",
         "publishedAt": "2026-11-29",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "0f2192268daf07544e134f3e42fd4d3d50a60d54d0966a70a5c5dfde04041b8f",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0224-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0224-2026-10.xml"
       }
     },
     {
@@ -12596,10 +12596,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=06",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=06",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "8cb302689dea179d7745c2c29a0427d3427625fe0de86e429d7333ebc2261421",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0206-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0206-2026-10.xml"
       }
     },
     {
@@ -14171,10 +14171,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=04",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=04",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "55591f9f6abf7ea8750b8b4d9dea3f676a0d9a2b7fe107db6368d5007e7efb87",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0204-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0204-2026-10.xml"
       }
     },
     {
@@ -15746,10 +15746,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=01",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=01",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "bd2c69183d9d06a043768196065e24d1ba112db395fc779554902504a7f14b19",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0201-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0201-2026-10.xml"
       }
     },
     {
@@ -17321,10 +17321,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=17",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=17",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "0e7922b526a085558f52957e034aec3f0a93522d9d49ebfa0b3995bc59b104aa",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0217-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0217-2026-10.xml"
       }
     },
     {
@@ -18896,10 +18896,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=20",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=20",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "107d54e15e63f6341b7e804197d87b37706689340b9242d091147f29d765c961",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0220-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0220-2026-10.xml"
       }
     },
     {
@@ -20471,10 +20471,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=21",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=21",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "fc77ef1fc718264c05b5bd523df576051f258f67ad0b958087d7167a6e1ad32b",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0221-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0221-2026-10.xml"
       }
     },
     {
@@ -22046,10 +22046,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=02",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=02",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "c045ebf601335f635d9154ab9cf2171ce201dd1e4188d9200517b1c8739f021a",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0202-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0202-2026-10.xml"
       }
     },
     {
@@ -23622,9 +23622,9 @@
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=05",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=05",
         "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "93af12c81c79b6e027722343b8e4451db6cb4c2e8d6e4f98227cf962ae1dc457",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0205-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0205-2026-10.xml"
       }
     },
     {
@@ -25196,10 +25196,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=07",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=07",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "23688c43af055efdf2c07d36ab522fcfcf276ce1022e4c238ab490e57abf099c",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0207-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0207-2026-10.xml"
       }
     },
     {
@@ -26771,10 +26771,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=08",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=08",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "d381e691970b242e70f87bb7cda356e2066e262cb6c7d84ceccc21ebef8baf4a",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0208-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0208-2026-10.xml"
       }
     },
     {
@@ -28346,10 +28346,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=09",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=09",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "c50d17e191b0663fde6dbfe981926c97b5d7b0a21b145d6385f5c0f0ccae576d",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0209-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0209-2026-10.xml"
       }
     },
     {
@@ -29921,10 +29921,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=10",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=10",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "e60e8913f07833a64122d622895eb9c4a54df98a26a7a66f05a044b07f17bfae",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0210-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0210-2026-10.xml"
       }
     },
     {
@@ -31496,10 +31496,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=11",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=11",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "eba188f22ea9248e577bdc3cfb02f7008c67d912a310a2ea9c6d036282026f33",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0211-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0211-2026-10.xml"
       }
     },
     {
@@ -33071,10 +33071,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=12",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=12",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "d8ee52e5784efd8f5ca30ad08f8b2999981063106b626cb767371bdb5cc466c4",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0212-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0212-2026-10.xml"
       }
     },
     {
@@ -34646,10 +34646,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=13",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=13",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "5685a186f9e88900b5af1021522157809eeaf4053c3db4b78f24226eb83602f3",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0213-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0213-2026-10.xml"
       }
     },
     {
@@ -36221,10 +36221,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=22",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=22",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "4b07530c4f521f2a21525212f010d14839b00ba1f266826240c0436c656fdde0",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0222-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0222-2026-10.xml"
       }
     },
     {
@@ -37796,10 +37796,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=23",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=23",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "418381e45897d89701213977da29a9904e56d050e91936413b1aac5aeee2ff00",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0223-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0223-2026-10.xml"
       }
     },
     {
@@ -39371,10 +39371,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=25",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=25",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "c69be19662ea1120db2dbade6102970d4a2412be78134788765487d77566a536",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0225-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0225-2026-10.xml"
       }
     },
     {
@@ -40946,10 +40946,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=26",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=26",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "77fdc57b9dfa1a71f883e567b7e02cc239a26563363a66b8983d48aaaa3fd116",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0226-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0226-2026-10.xml"
       }
     },
     {
@@ -42521,10 +42521,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=27",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=27",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "13663036cfcf77847f202c09df20de83609c4a8fb0d6b409e8062307c59819f8",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0227-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0227-2026-10.xml"
       }
     },
     {
@@ -44096,10 +44096,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=28",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=28",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "bd37ca6a1f11c880967b227b95db6ceb07fd3f6a3a2c59725c14552469eaa144",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0228-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0228-2026-10.xml"
       }
     },
     {
@@ -45671,10 +45671,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=29",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=29",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "537d8182abef65cbeb419d652e1b771dded1d59c581ce5ac49ae54092b96a3ca",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0229-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0229-2026-10.xml"
       }
     },
     {
@@ -47246,10 +47246,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=30",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=30",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "1ffbff92570390026a5723a844a1ed54817d9e33831ee6b4dbc689528cffb2a6",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0230-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0230-2026-10.xml"
       }
     },
     {
@@ -48821,10 +48821,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=31",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=31",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "aa14ed417d26dbb7199c3bbb9be0de22676b4b5b9584038ab221752de3f09188",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0231-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0231-2026-10.xml"
       }
     },
     {
@@ -50396,10 +50396,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=32",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=32",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "d4ea6ce37b1e7fc516b4d7245b73e5813c4b099e5cd6a845c9335d962bc83a9e",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0232-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0232-2026-10.xml"
       }
     },
     {
@@ -51971,10 +51971,10 @@
       "source": {
         "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=10&tahun=2026&provinsi=02&pemda=33",
         "portalUrl": "https://djpk.kemenkeu.go.id/portal/data/apbd?periode=10&tahun=2026&provinsi=02&pemda=33",
-        "publishedAt": "2026-12-06",
-        "checkedAt": "2026-12-07T00:49:39.062Z",
+        "publishedAt": "2026-12-13",
+        "checkedAt": "2026-12-14T08:25:29.892Z",
         "batchId": "2642cffd655ea732489e95b1f702e992bc38aaddc2b51ee4206c5f3299961f15",
-        "rawPath": "/data/raw/2026-12-07T00-49-39-062Z/0233-2026-10.xml"
+        "rawPath": "/data/raw/2026-12-14T08-25-29-892Z/0233-2026-10.xml"
       }
     }
   ]
